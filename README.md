@@ -3,8 +3,7 @@
 ![License](https://img.shields.io/badge/license-MIT-blue.svg) ![Last Commit](https://img.shields.io/github/last-commit/Alaashamel/youssef_mostafa_driveClone)
 
 
-Youssef Mostafa DriveClone — a Code project by Alaashamel.
-
+A placeholder repository (README, LICENSE, and contributing guide only) — no source code has been added yet.
 ## ✨ Features
 
 - Built primarily with **Code**
